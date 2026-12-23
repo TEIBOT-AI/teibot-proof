@@ -1,0 +1,6 @@
+# 2026-12-24 の有料記事の指紋  作った時刻 2026-12-24T06:40:13+09:00
+# 計算: SHA-256（締切の後に articles/ に置く元ファイルそのまま）
+b129678ed3d68455cbefbfd306a7dcb0d86ddeb25b0d5a1bb4d82f702ba0464b  morning.md
+e607871cd7fb4c29e103c70e150c5c3e1faf279e07373a6d8589b197b5be5001  lunch.md
+8cf1ea25f170da6ecddd3084de2c4064f27f39e04dfa97118089a3864d72ac63  dinner.md
+df017466c9cba66216330dec2067cbd61c04b96b12b76c22843314db7a4fb429  all.md
